@@ -6,7 +6,7 @@ import { KEY_ACCESS_TOKEN, LANGUAGE_VI } from '@/config/constants';
 import { PRIVATE_ROUTERS, PUBLIC_ROUTERS } from './config/routers';
 import { routing } from './i18n/routing';
 
-export function middleware(req: NextRequest) {
+export function proxy(req: NextRequest) {
   const res = createMiddleware(routing)(req);
 
   if (!res.headers.has('x-default-locale')) {
