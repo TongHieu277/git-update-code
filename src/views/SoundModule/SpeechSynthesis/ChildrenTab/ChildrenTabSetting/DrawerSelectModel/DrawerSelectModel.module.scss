@@ -1,0 +1,25 @@
+.dsm__drawer {
+  .dsm-drawer__body {
+    .model__item {
+      .item-model__wrap {
+        border: 1px solid rgba(0, 0, 29, 0.102);
+        transition: background ease-in-out 0.15s;
+        -webkit-transition: background ease-in-out 0.15s;
+        -o-transition: background ease-in-out 0.15s;
+        -moz-transition: background ease-in-out 0.15s;
+
+        // .item-model__title {
+        // }
+
+        &:hover,
+        &--selected {
+          background-color: rgba(0, 0, 0, 0.08);
+        }
+
+        .item-model__des {
+          color: rgba(0, 0, 17, 0.529);
+        }
+      }
+    }
+  }
+}

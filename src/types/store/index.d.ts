@@ -1,0 +1,10 @@
+import type { Action, ThunkAction, UnknownAction } from '@reduxjs/toolkit';
+
+import store from '@/store';
+
+export type AppDispatch = typeof store.dispatch;
+export type RootState = ReturnType<typeof store.getState>;
+export type AppThunk<ReturnType = void> = ThunkAction<ReturnType, RootState, unknown, Action<string>>;
+export type ReducerFunc<T> = ((state: T | undefined, action: UnknownAction) => T) & {
+  getInitialState: () => T;
+};

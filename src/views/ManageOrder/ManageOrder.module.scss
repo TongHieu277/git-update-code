@@ -1,0 +1,108 @@
+@use '@/styles/variable' as v;
+
+.sidebar__toggle {
+  position: fixed;
+  z-index: 10;
+  border-width: 1px;
+  border-radius: 0.375rem;
+  cursor: pointer;
+  padding: 0.75rem;
+  color: #fff;
+  padding: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  width: 44px;
+  height: 42px;
+  margin: 20px;
+  @media screen and (max-width: 768px) {
+    & {
+      margin: 10px 0 0 10px;
+    }
+  }
+}
+.icon_menu_dark {
+  border-color: hsla(0, 0%, 100%, 0.2);
+}
+.icon_menu_light {
+  border-color: #000;
+}
+.button_input_code {
+  &:disabled {
+    background: #aaa4a4 !important;
+    color: #e2e0e0 !important;
+  }
+}
+.informationUser {
+  padding: 20px;
+  .total_contact {
+    font-size: 20px;
+    font-family: 'inter-medium', sans-serif;
+    padding-bottom: 20px;
+  }
+}
+
+.selected {
+  width: 180px;
+  :global {
+    .ant-select-selector {
+      border-radius: 1px;
+      text-align: left;
+    }
+  }
+}
+
+.input_search {
+  height: auto;
+  border-radius: 1px;
+}
+
+.modal_license {
+  :global {
+    .ant-modal-close-x {
+      display: none;
+    }
+  }
+}
+
+.licenseOrder {
+  display: flex;
+  gap: 10px;
+  div {
+    border-radius: 5px;
+    padding: 10px;
+    border: 1px solid #aaa4a4;
+    width: 100%;
+  }
+  button {
+    border-radius: 3px;
+    border: 1px solid #aaa4a4;
+  }
+}
+
+.button_cancel {
+  border: none;
+  background: v.$primaryColor;
+  color: #000;
+  &:hover,
+  &:focus {
+    background: v.$primaryColor !important;
+    color: #000 !important;
+  }
+}
+.button_cancel:disabled {
+  span {
+    color: #000;
+  }
+}
+.list_user_text {
+  font-size: 20px;
+  font-family: 'inter-medium', sans-serif;
+  padding-bottom: 20px;
+  color: #000;
+}
+
+@media screen and (max-width: 576px) {
+  .list_user_text {
+    display: none;
+  }
+}

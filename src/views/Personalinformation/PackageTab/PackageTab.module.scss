@@ -1,0 +1,34 @@
+.package-tab__wrap {
+  .package-tab__container {
+    .package-tab__package-group {
+      .package-info__wrap {
+        border-bottom: 1px solid rgb(208 213 221 /1);
+
+        .package-info__container {
+          .package-info__item {
+            color: rgb(102 112 133 / 1);
+
+            > span {
+              &:first-child {
+                font-weight: 500;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .package-statistics__wrap {
+      .package-statistics__list {
+        > .package-statistics__item {
+          margin-top: 12px;
+
+          .item__title {
+            color: rgb(102 112 133 / 1);
+            font-weight: 500;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,93 @@
+@use '@/styles/variable' as v;
+
+.main-preview-component {
+  .preview-image {
+    img {
+      // filter: brightness(0) invert(1);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .input-group__input-box {
+      // border: 1px solid v.$backgroundColorForm;
+      // background: v.$backgroundColorForm;
+      border-radius: 28px;
+      // box-shadow: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+
+      .input-group__attach-file {
+        // transform: translateY(-50%);
+        // -ms-transform: translateY(-50%);
+        // -moz-transform: translateY(-50%);
+        // -webkit-transform: translateY(-50%);
+        // -o-transform: translateY(-50%);
+        // z-index: 9;
+      }
+
+      .input-typing__wrap {
+        display: flex;
+        align-items: end;
+
+        gap: 10px;
+
+        padding: 0 12px;
+        .input-typing__input {
+          width: 100%;
+          margin-bottom: 0;
+
+          :global {
+            .ant-input {
+              //   height: 40px;
+              border: none;
+              // overflow-y: hidden;
+              margin-left: 6px;
+              resize: none;
+              background: transparent;
+              padding: 12px 0 12px 8px;
+              line-height: 1.4;
+              &:focus {
+                box-shadow: none;
+              }
+            }
+          }
+        }
+      }
+
+      .input-typing__icon-send {
+        // transform: translateY(-50%);
+        // -ms-transform: translateY(-50%);
+        // -moz-transform: translateY(-50%);
+        // -webkit-transform: translateY(-50%);
+        // -o-transform: translateY(-50%);
+
+        .icon-send__wrap {
+          border-radius: 100%;
+          color: rgba(255, 255, 255, 1);
+          border: none;
+          outline: none;
+          // transition: background ease 0.08s;
+          // -moz-transition: background ease 0.08s;
+          // -o-transition: background ease 0.08s;
+          // -webkit-transition: background ease 0.08s;
+        }
+
+        &.input-typing__icon-send--disabled {
+          .icon-send__wrap {
+            background: rgb(103, 103, 103, 0.4);
+            cursor: not-allowed;
+            pointer-events: none;
+          }
+        }
+
+        &.input-typing__icon-send--active {
+          .icon-send__wrap {
+            cursor: pointer;
+            background: v.$primaryColor;
+            background: v.$primaryColor;
+            background: v.$primaryColor;
+            background: v.$primaryColor;
+          }
+        }
+      }
+    }
+  }
+}

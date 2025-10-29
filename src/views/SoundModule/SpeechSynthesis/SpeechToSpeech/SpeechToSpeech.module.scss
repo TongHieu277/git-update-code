@@ -1,0 +1,45 @@
+.sts__wrap {
+  .sts__container {
+    .sts__above {
+      .sts__interactive-box {
+        border: 1px dashed #d9d9d9;
+        background-color: rgba(0, 0, 0, 0.02);
+
+        .upload-dragger__wrap {
+          > div {
+            background-color: transparent;
+            border: none;
+
+            > span {
+              padding: 0;
+            }
+          }
+
+          .upload-dragger__drag-icon {
+            border: 1px solid rgba(0, 0, 29, 0.102);
+          }
+
+          .upload-dragger__drag-text-or {
+            > div {
+              border: 1px solid rgba(0, 0, 29, 0.102);
+            }
+          }
+
+          .upload-dragger__record-audio {
+            .record-audio__wrap {
+              border: 1px solid rgba(0, 0, 29, 0.102);
+              transition: background ease-in-out 0.15s;
+              -moz-transition: background ease-in-out 0.15s;
+              -webkit-transition: background ease-in-out 0.15s;
+              -o-transition: background ease-in-out 0.15s;
+
+              &:hover {
+                background-color: rgba(0, 0, 29, 0.1);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

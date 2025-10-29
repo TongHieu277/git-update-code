@@ -1,0 +1,25 @@
+.modal-video {
+  top: 80px !important;
+  :global {
+    .ant-modal-content {
+      padding: 0 !important;
+      // background: linear-gradient(69.46deg, #222429 12.13%, #1d1d1d 49.54%, #4f6d6e 101.17%);
+
+      .ant-modal-close {
+        svg {
+          // color: white;
+        }
+      }
+    }
+  }
+
+  .detail-info {
+    :global {
+      .ant-tabs,
+      .ant-tabs-content,
+      .ant-tabs-tabpane {
+        height: 100% !important;
+      }
+    }
+  }
+}

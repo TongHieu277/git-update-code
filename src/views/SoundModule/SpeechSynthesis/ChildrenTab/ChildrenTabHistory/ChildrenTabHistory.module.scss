@@ -1,0 +1,28 @@
+.cth__wrap {
+  .cth__container {
+    .cth__list-history {
+      .cth-item__history {
+        .item-action__wrap {
+          .item-action__icon {
+            transition: background-color ease-in 0.15s;
+            -webkit-transition: background-color ease-in 0.15s;
+            -o-transition: background-color ease-in 0.15s;
+            -moz-transition: background-color ease-in 0.15s;
+
+            &:hover {
+              background-color: rgba(0, 0, 23, 0.043);
+            }
+          }
+        }
+
+        &:hover {
+          background-color: #f4f4f5;
+
+          .item-action__wrap {
+            display: flex;
+          }
+        }
+      }
+    }
+  }
+}

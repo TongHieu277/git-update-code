@@ -1,0 +1,32 @@
+.mov__wrap {
+  .mov__content {
+    // background-color: rgba(26, 27, 27, 1) !important;
+
+    // .mov__body {
+    //   display: flex;
+    // }
+  }
+
+  .mov-video__tabs {
+    :global {
+      .ant-tabs-nav {
+        &::before {
+          border-bottom-color: rgba(255, 255, 255, 0.6) !important;
+        }
+      }
+    }
+  }
+
+  @media (min-width: 1024px) {
+    width: 80vw !important;
+
+    .mov-video__wrap,
+    .mov-video__info {
+      width: calc((100% - 24px) / 2);
+    }
+  }
+
+  @media (min-width: 1560px) {
+    width: 60vw !important;
+  }
+}

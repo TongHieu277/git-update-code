@@ -1,0 +1,13 @@
+.section-header {
+  padding: 5px 0;
+  @media (min-width: 1024px) {
+    .header-like {
+      width: 300px;
+      padding-left: 16px;
+
+      div {
+        font-weight: 500;
+      }
+    }
+  }
+}

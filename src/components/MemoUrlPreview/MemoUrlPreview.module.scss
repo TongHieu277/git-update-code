@@ -1,0 +1,33 @@
+.UrlPreview {
+  cursor: pointer;
+}
+.UrlPreview:hover {
+  .TextUrlPreview {
+    color: #1890ff !important;
+  }
+}
+.ImagePreview {
+  width: 130px;
+  height: 130px;
+  max-width: unset;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 10px 0 0 10px;
+  -webkit-border-radius: 10px 0 0 10px;
+  -moz-border-radius: 10px 0 0 10px;
+  -ms-border-radius: 10px 0 0 10px;
+  -o-border-radius: 10px 0 0 10px;
+}
+.replyText {
+  width: 100%;
+  display: inline-block;
+  p {
+    margin-bottom: 0;
+  }
+  ol,
+  ul,
+  menu {
+    list-style: decimal;
+    margin-left: 20px;
+  }
+}

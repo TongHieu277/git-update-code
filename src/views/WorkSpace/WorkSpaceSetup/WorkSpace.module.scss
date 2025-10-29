@@ -1,0 +1,32 @@
+.work-space-setup {
+  @media (min-width: 1024px) {
+    height: 100%;
+
+    .step-item {
+      color: #b9bbc1;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      div {
+        width: 20px;
+        height: 20px;
+        border-radius: 999px;
+        background: #b9bbc1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #a4a4a6;
+      }
+    }
+
+    .step-active {
+      color: #1a1a1a;
+
+      div {
+        color: #1a1a1a;
+      }
+    }
+  }
+}

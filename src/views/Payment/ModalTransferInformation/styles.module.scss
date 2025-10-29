@@ -1,0 +1,187 @@
+.modal_info {
+  // height: 454px;
+
+  top: 50px !important;
+  :global {
+    .ant-modal-content {
+      height: 100%;
+      padding: 0;
+      background: #f4f5f9;
+      .ant-modal-close {
+        display: none;
+      }
+      .ant-modal-body {
+        height: 100%;
+      }
+    }
+  }
+  .button_close {
+    z-index: 2;
+    position: absolute;
+    background: #393941;
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: -11px;
+    right: -11px;
+    cursor: pointer;
+    &::after {
+      content: '';
+      height: 15px;
+      border-left: 2px solid #fff;
+      position: absolute;
+      transform: rotate(45deg);
+      // left: 28px;
+    }
+    &::before {
+      content: '';
+      height: 15px;
+      border-left: 2px solid #fff;
+      position: absolute;
+      transform: rotate(-45deg);
+      // left: 28px;
+    }
+  }
+  @media screen and (max-width: 576px) {
+    & {
+      top: 20px !important;
+    }
+  }
+}
+
+.modal_header {
+  background: #fff;
+  border-radius: 4px 4px 0 0;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+  text-align: center;
+  position: relative;
+
+  .modal_header_wrap {
+    transition: all 0.4s ease;
+    padding: 12px 36px;
+    position: relative;
+    min-height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+      color: #10a37f;
+      opacity: 1;
+      font-size: 18px;
+      font-weight: 700;
+    }
+  }
+}
+
+.form_submit {
+  padding: 12px 36px;
+  transition: all 0.5s ease;
+  .handle_form {
+    margin: 12px 0;
+    .input_text {
+      height: 44px;
+      border-radius: 1px;
+      &:hover,
+      &:focus {
+        border: 1px solid #d9d9d9;
+        box-shadow: unset;
+      }
+    }
+    .footer_button {
+      margin: 12px 0 18px;
+      text-align: center;
+
+      button {
+        min-width: 200px;
+        height: 36px;
+        span {
+          color: #fff;
+        }
+        &:hover {
+          border: none;
+        }
+      }
+    }
+  }
+
+  .info_transfer {
+    display: flex;
+    align-items: center;
+    .info_logo {
+      flex: 0 0 110px;
+      img {
+        background-color: #fff;
+        padding: 5px;
+        width: 100px;
+        height: 50px;
+      }
+    }
+    .info_account {
+      flex-grow: 1;
+    }
+  }
+  @media screen and (max-width: 576px) {
+    & {
+      padding: 12px 10px;
+      .handle_form {
+        .input_text {
+          height: 35px;
+        }
+      }
+    }
+  }
+}
+
+.form_complete {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  .order_text {
+    font-size: 16px;
+    font-weight: 700;
+    span {
+      color: #10a37f;
+    }
+  }
+
+  .transfer_by_information {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .form_submit {
+    flex-grow: 1;
+    .info_transfer {
+      display: flex;
+      align-items: center;
+      min-height: 150px;
+      .info_logo {
+        flex: 0 0 110px;
+        img {
+          background-color: #fff;
+          padding: 5px;
+          width: 100px;
+          height: 50px;
+        }
+      }
+      .info_account {
+        flex-grow: 1;
+        div {
+          font-size: 16px;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+}
+
+.modal_transfer {
+  .qrcode {
+    display: flex;
+    align-self: center;
+  }
+}

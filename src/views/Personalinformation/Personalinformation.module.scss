@@ -1,0 +1,37 @@
+// @use '@/styles/variable' as v;
+
+.information-user__wrap {
+  .information-user__container {
+    max-width: 1280px;
+  }
+
+  .information-user__body {
+    .information-user__tabs {
+      :global {
+        .ant-tabs-nav {
+          .ant-tabs-nav-wrap {
+            .ant-tabs-nav-list {
+              .ant-tabs-tab {
+                padding: 12px;
+              }
+            }
+          }
+        }
+
+        .ant-tabs-content-holder {
+          height: 100%;
+          overflow: hidden;
+
+          .ant-tabs-content {
+            height: 100%;
+            overflow: hidden auto;
+
+            &::-webkit-scrollbar {
+              width: 0px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

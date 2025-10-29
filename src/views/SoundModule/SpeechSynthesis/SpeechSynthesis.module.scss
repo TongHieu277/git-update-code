@@ -1,0 +1,46 @@
+.ss__wrap {
+  //   .ss__container {
+  //     .ss-tabs__wrap {
+  //     }
+  //   }
+
+  @media (min-width: 1024px) {
+    .ss__container {
+      .ss-tabs__wrap {
+        width: 500px;
+        border-left: 1px solid rgba(0, 0, 29, 0.102);
+
+        .tabs-ss__wrap {
+          :global {
+            .ant-tabs-nav {
+              padding: 0 20px;
+
+              .ant-tabs-nav-wrap {
+                .ant-tabs-nav-list {
+                  .ant-tabs-tab {
+                    .ant-tabs-tab-btn {
+                      font-weight: 500;
+                    }
+                  }
+                }
+              }
+            }
+
+            .ant-tabs-content-holder {
+              overflow: hidden;
+
+              .ant-tabs-content,
+              .ant-tabs-tabpane {
+                height: 100%;
+              }
+
+              .ant-tabs-content {
+                overflow: hidden auto;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

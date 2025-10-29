@@ -1,0 +1,40 @@
+.modal-create {
+  .child-item {
+    .title-des {
+      font-size: 12px;
+      opacity: 0.8;
+      opacity: 1;
+      text-align: center;
+    }
+  }
+  @media (min-width: 1024px) {
+    width: 50%;
+
+    .child-item {
+      position: relative;
+      width: 50%;
+      .title-des {
+        font-size: 12px;
+        opacity: 0.8;
+        opacity: 1;
+        text-align: center;
+      }
+
+      .btn-create {
+        opacity: 0;
+        position: absolute;
+        bottom: 12px;
+      }
+
+      &:hover {
+        .title-des {
+          opacity: 0;
+        }
+
+        .btn-create {
+          opacity: 1;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+@use '@/styles/variable' as v;
+
+.gvtbc__wrap {
+  .gvtbc__container {
+    // .gvtbc__header {
+    // }
+
+    // .gvtbc__body {
+    .gvtbc__steps {
+      :global {
+        .ant-steps-item {
+          .ant-steps-item-content {
+            .ant-steps-item-title {
+              color: rgba(0, 0, 0, 1);
+              font-size: 14px;
+              font-weight: 600;
+            }
+          }
+
+          .ant-steps-item-icon {
+            > .ant-steps-icon {
+              color: rgba(255, 255, 255, 1);
+              font-weight: 500;
+            }
+          }
+
+          &.ant-steps-item-active {
+            .ant-steps-item-tail {
+              &::after {
+                background-color: rgba($color: v.$primaryColor, $alpha: 0.8);
+              }
+            }
+          }
+
+          &.ant-steps-item-wait {
+            .ant-steps-item-icon {
+              // background-color: rgb(54, 54, 54);
+            }
+
+            .ant-steps-item-tail {
+              &::after {
+                background-color: rgba(0, 0, 0, 0.2);
+              }
+            }
+          }
+        }
+      }
+    }
+
+    // .gvtbc-step__content {
+    // }
+    // }
+  }
+}

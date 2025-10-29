@@ -1,0 +1,51 @@
+@use '@/styles/variable' as v;
+
+.gi__wrap {
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0px 4px 12px rgba(64, 85, 128, 0.16);
+
+  .gi__form {
+    .gi__segmented {
+      background: #ececec;
+      padding: 3px;
+      :global {
+        .ant-segmented-group {
+          .ant-segmented-item {
+            width: 50%;
+
+            .ant-segmented-item-label {
+              color: #adb1b3;
+              font-weight: 500;
+            }
+
+            &.ant-segmented-item-selected {
+              background: #fff !important;
+              // color: #fff;
+
+              .ant-segmented-item-label {
+                color: #000;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .gi__textarea {
+      &::-webkit-scrollbar {
+        width: 0px;
+      }
+
+      // &::-webkit-scrollbar-track {
+      //   color: v.$primaryColor;
+      // }
+    }
+
+    .gi__form-content {
+      > div {
+        border: 0.5px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+  }
+}

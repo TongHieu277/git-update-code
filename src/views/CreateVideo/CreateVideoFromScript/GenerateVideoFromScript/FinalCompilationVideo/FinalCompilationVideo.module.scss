@@ -1,0 +1,18 @@
+.fcv__wrap {
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+  box-shadow: 0px 4px 12px rgba(64, 85, 128, 0.16);
+
+  .fcv__container {
+    > div {
+      border: 0.5px solid rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  // .fcv-video__wrap {
+  //   aspect-ratio: 1 / 1;
+
+  // .fcv-video {
+  // }
+  // }
+}

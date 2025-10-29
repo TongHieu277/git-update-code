@@ -1,0 +1,97 @@
+@use '@/styles/variable' as v;
+
+.sa__wrap {
+  .sa__container {
+    .sa-body__wrap {
+      .sa-body__container {
+        .sa-list-prompt__wrap {
+          grid-auto-rows: minmax(1fr, 1fr);
+
+          .item-prompt__wrap {
+            .item-prompt__container {
+              border: 1px solid rgba(82, 100, 154, 0.13);
+              transition: all ease-in-out 0.15s;
+              -webkit-transition: all ease-in-out 0.15s;
+              -moz-transition: all ease-in-out 0.15s;
+              -o-transition: all ease-in-out 0.15s;
+
+              &:hover {
+                box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.08), 0 8px 24px 0 rgba(0, 0, 0, 0.04);
+              }
+            }
+
+            .item-prompt__top {
+              .ip-infor__wrap {
+                .ip-infor__name {
+                  color: #1c1d23;
+                }
+
+                .ip-infor__des {
+                  color: rgba(56, 55, 67, 0.8);
+                }
+              }
+            }
+
+            .ip__divider {
+              border-bottom: 0.5px solid #f0f0f5;
+            }
+
+            .item-prompt__end {
+              .item-prompt__evaluate {
+                > div {
+                  > div {
+                    color: rgba(29, 28, 35, 0.35);
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  //   @media (min-width: 1024px) {
+  //     .sa__container {
+  //       .sa-body__wrap {
+  //         .sa-list-prompt__wrap {
+  //           .item-prompt__wrap {
+  //             .item-prompt__container {
+  //             }
+
+  //             .item-prompt__top {
+  //               .ip-infor__wrap {
+  //                 .ip-infor__name {
+  //                 }
+  //               }
+  //             }
+  //           }
+  //         }
+  //       }
+  //     }
+  //   }
+}
+
+.scale-animation {
+  animation: scaleUp 0.6s infinite alternate ease-in-out;
+}
+
+@keyframes scaleUp {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.7);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.sa_wrap__menu {
+  :global {
+    .ant-drawer-body {
+      padding: 12px 16px !important;
+    }
+  }
+}

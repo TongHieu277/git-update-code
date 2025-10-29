@@ -1,0 +1,10 @@
+.form--assistant__answered {
+  .upload-file {
+    :global {
+      .ant-upload.ant-upload-select {
+        border: 1px dashed #3b3c3e !important;
+        border-radius: 12px !important;
+      }
+    }
+  }
+}

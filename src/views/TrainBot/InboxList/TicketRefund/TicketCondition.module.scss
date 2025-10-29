@@ -1,0 +1,16 @@
+.form_ticket_condition {
+  border: 1px solid #8d8b8b;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 360px;
+  overflow-x: hidden;
+  flex: 1;
+
+  :global {
+    .ant-btn-default:disabled {
+      span {
+        color: #fff !important;
+      }
+    }
+  }
+}

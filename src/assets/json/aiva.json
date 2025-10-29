@@ -1,0 +1,231 @@
+{
+    "_id": "65a691118feda367cf0d3b03",
+    "status": "Active",
+    "children": [
+        {
+            "beforePrompt": null,
+            "name": "Lên kế hoạch đăng bài Facebook",
+            "content": null,
+            "step": 1,
+            "isApprovedRun": "No",
+            "isAutoGenImg": "No",
+            "stepType": "Prompt",
+            "actionType": null,
+            "_id": "6699c6906609905314774c6e",
+            "promptObjId": {
+                "_id": "6582c5feff28432637918b9c",
+                "attributeObjIds": [
+                    {
+                        "_id": "67af19dcd98fffa3b402498d",
+                        "promptObjId": "6582c5feff28432637918b9c",
+                        "name": "Nhập vào chủ đề hoặc sản phẩm/dịch vụ của bạn",
+                        "code": "[FIELD1]",
+                        "type": "Text",
+                        "required": "No",
+                        "hint": null,
+                        "options": [
+                            {
+                                "label": null,
+                                "value": null
+                            }
+                        ],
+                        "nameTranslates": {
+                            "en": "Enter your topic or product/service",
+                            "ja": "トピックまたは製品/サービスを入力してください"
+                        }
+                    },
+                    {
+                        "_id": "67af19dcd98fffa3b402498a",
+                        "promptObjId": "6582c5feff28432637918b9",
+                        "name": "Nhập vào chủ đề hoặc sản phẩm",
+                        "code": "[FIELD2]",
+                        "type": "Text",
+                        "required": "No",
+                        "hint": null,
+                        "options": [
+                            {
+                                "label": null,
+                                "value": null
+                            }
+                        ],
+                        "nameTranslates": {
+                            "en": "Enter your topic or product/service",
+                            "ja": "トピックまたは製品/サービスを入力してください"
+                        }
+                    }
+                ],
+                "attachmentObjId": {
+                    "name": "facebook-2-50x50.png",
+                    "link": "https://sites-aibestseller.s3.ap-east-1.amazonaws.com/wp-content/uploads/sites/8/facebook-2-50x50.png"
+                },
+                "name": "Kế hoạch nội dung Facebook",
+                "summary": "Kế hoạch nội dung bài đăng 30 ngày trên Facebook tùy theo mục tiêu của bạn",
+                "content": "Bạn là một chuyên gia chiến lược truyền thông xã hội,  Nhiệm vụ của bạn là tạo ra 1 kế hoạch đăng bài với 30 ý tưởng nội dung với chủ đề [FIELD1], có khả năng lan truyền mạnh mẽ cho Facebook fanpage sao cho hấp dẫn, phù hợp, và hướng đến đối tượng khách hàng tiềm năng trong lĩnh vực này\nMỗi ý tưởng nên bao gồm một chủ đề cụ thể liên quan đến lĩnh vực và xem xét các xu hướng nổi bật hoặc tính thời vụ để tối đa hóa sự tương tác. Đảm bảo rằng các ý tưởng phù hợp với sở thích đa dạng của khán giả trong lĩnh vực và được thay đổi phong phú để giữ cho nội dung luôn mới mẻ và thú vị.\nTrình bày dưới dạng bảng với các cột: Ý tưởng nội dung, Mô tả, Chủ đề, Tiêu đề hấp dẫn",
+                "hint": "[hide]",
+                "promptId": 1075,
+                "nameTranslates": {
+                    "en": "Facebook Content Plan",
+                    "ja": "Facebookコンテンツプラン"
+                },
+                "summaryTranslates": {
+                    "en": "30-Day Facebook Post Content Plan Based on Your Goals",
+                    "ja": "目標に基づいた 30 日間の Facebook 投稿コンテンツ プラン"
+                },
+                "chatGPTObjId": {
+                    "_id": "65a4a088ea260566afb9223a",
+                    "code": "gpt-4o-mini",
+                    "name": "GPT-4o-Mini"
+                },
+                "isLocked": false
+            },
+            "nameTranslates": {
+                "en": "Plan your Facebook posts",
+                "ja": "Facebook投稿を計画する"
+            }
+        },
+        {
+            "beforePrompt": null,
+            "name": "Viết nội dung đầu tiên",
+            "content": "Based on the above plan, your task is to craft the first topic,  start with a hook that engage immediately the audience. \nThe goal is to engage your audience, effectively communicate your message, and inspire interaction with your content, using relevant emoji,  no yapping\nAlso include relevant and hashtags and end with a clear call to action.",
+            "step": 2,
+
+"isApprovedRun": "No",
+            "isAutoGenImg": "Yes",
+            "stepType": "Prompt",
+            "actionType": null,
+            "_id": "669a18e5da4e0e27ab0e103a",
+            "nameTranslates": {
+                "en": "Write first content",
+                "ja": "最初にコンテンツを書く"
+            }
+        },
+        {
+            "beforePrompt": null,
+            "name": "Bài viết thứ 2",
+            "content": "Continue with the next post",
+            "step": 3,
+            "isApprovedRun": "No",
+            "isAutoGenImg": "Yes",
+            "stepType": "Prompt",
+            "actionType": null,
+            "_id": "669a18fdda4e0e27ab0e103b",
+            "nameTranslates": {
+                "en": "Article 2",
+                "ja": "2番目の記事"
+            }
+        },
+        {
+            "beforePrompt": null,
+            "name": "Bài viết thứ 3",
+            "content": "Continue with the next post",
+            "step": 4,
+            "isApprovedRun": "No",
+            "isAutoGenImg": "Yes",
+            "stepType": "Prompt",
+            "actionType": null,
+            "_id": "66b9ddfb9370d78cf80a1459",
+            "nameTranslates": {
+                "en": "Article 3",
+                "ja": "第3条"
+            }
+        },
+        {
+            "beforePrompt": null,
+            "name": "5 bài viết kế tiếp",
+            "content": "Continue with the next post",
+            "step": 5,
+            "isApprovedRun": "Yes",
+            "isAutoGenImg": "No",
+            "stepType": "Prompt",
+            "actionType": null,
+            "_id": "66c6b2f141571768c10d11bc",
+            "nameTranslates": {
+                "en": "Next 5 articles",
+                "ja": "次の 5 つの記事"
+            }
+        }
+    ],
+    "attachmentObjId": {
+        "name": "facebook (5).png",
+        "link": "https://admin.aiva.vn/storage/uploads/images/2024/1/16/CdaN0o6gYHuGWOBPNLv1KNGP7Ay2qM5ArA3hU3uX.png"
+    },
+    "name": "Viết 8 bài viết đăng Facebook",
+    "code": "DANG-BAI-SOCIAL",
+    "description": "Lên kế hoạch, viết bài cho social media thật đơn giản",
+    "updatedBy": "65c3b47e7ebaf7256707cb52",
+    "flagTranslate": "Yes",
+    "descriptionTranslates": {
+        "en": "Planning and writing for social media made simple",
+        "ja": "ソーシャルメディアの記事の企画と作成が簡単"
+    },
+    "nameTranslates": {
+        "en": "Write 8 articles to post on Facebook",
+        "ja": "8 つの記事を書いて Facebook に投稿する"
+    },
+    "promptWorkflowId": 12,
+    "linkHelp": "https://www.youtube.com/watch?v=4XQjUBRoo2g",
+    "autoRun": "Yes",
+    "pins": [
+        "65e055a0ae05dccb4009395d",
+        "6583a883e521295a1ceaa8a2",
+        "668bef737115911c9b0183d0",
+        "65d479f337d75e9a96c993ca",
+        "65addadbee2d196ed10f094d",
+        "66a271d660152f99746573cf",
+        "66a3cf3f408c6ddfc90277f3",
+        "65d45ac937d75e9a96c8a2a3",
+        "66c477335550afebe6454f37",
+        "65c396ce93a537bf7a0bd2b4",
+        "6582d5c6dc8bed5706f0b9b6",
+        "65d9bebee947f3e60666c4de",
+        "670bd6a9611523a76fc98613",
+        "67035fa52fcc2b4574014f0d",
+        "675ff29a226611bfd4ae0be9",
+        "6675271c22487fd4d0097124"
+    ],
+    "tagObjIds": [
+        {
+            "name": "Facebook"
+        }
+    ],
+    "assistantObjId": {
+        "_id": "66bec48f490022846b0633c3",
+        "name": "Lily",
+        "positionName": "Social Media Manager",
+        "attachmentObjId": {
+            "name": "Lily.jpg",
+            "link": "https://admin.aiva.vn/storage/uploads/images/2024/8/16/3Y6WLHpjYMLxnmMx9n4SyRhKWbFY1Ox5z9BShV5Q.jpg"
+        },
+        "skills": [
+            "Quản lý fanpage",
+            "Viết bài Facebook"
+        ],
+        "assistantId": 2
+    },
+
+"votes": [
+        "67023c642fcc2b4574014efb",
+        "65fd2ee0bc69ea16c90a836f",
+        "670dd6b2611523a76f0cbd71",
+        "6730c4682b3def278c0c2e65",
+        "670360605025f0574b0b4bd4",
+        "666f0579c51880e178d5f610",
+        "66e04aa8772911372c62f266",
+        "663ef0f8e9840e6b9105b5bd",
+        "675703d1226611bfd49c6a9f",
+        "673ac1330868a45e5f07fb9d",
+        "676914a34e57c5c96105728a",
+        "661a7aee641e9063d20ee846",
+        "66c32d1d31633e5ac909a993",
+        "6789d6a4658e84024f026b22",
+        "66f2691f8fa810d71a0f4f05",
+        "65bb43f43ab77a2c3f053d9c",
+        "6750052eff7930aa9743a253",
+        "67a5c8a3d98fffa3b40248d8",
+        "67b834ece3bb0561ad245ec3",
+        "6784782edb0c148e310bc4b7"
+    ],
+    "isDuplicate": "No",
+    "countVote": 19,
+    "countRun": 1435
+}

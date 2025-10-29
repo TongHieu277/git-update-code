@@ -1,0 +1,110 @@
+@use '@/styles/variable' as v;
+
+.main-chat-create-assistant {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  overflow: auto;
+
+  .chat-section {
+    flex: 1;
+  }
+
+  // form {
+  //   position: fixed;
+  //   bottom: 0;
+  //   left: 0;
+  //   width: 100%;
+  //   padding: 10px;
+  //   z-index: 9999;
+  // }
+
+  .input-group__input-box {
+    border: 1px solid #3b3c3e4d;
+    // background: v.$backgroundColorForm;
+    // background: #0f0f0f;
+    border-radius: 15px;
+    .input-group__attach-file {
+      img {
+        filter: brightness(0) invert(1);
+      }
+      // transform: translateY(-50%);
+      // -ms-transform: translateY(-50%);
+      // -moz-transform: translateY(-50%);
+      // -webkit-transform: translateY(-50%);
+      // -o-transform: translateY(-50%);
+      // z-index: 9;
+    }
+
+    .input-typing__wrap {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+
+      padding: 0 10px;
+      .input-typing__input {
+        width: 100%;
+        margin-bottom: 0;
+        padding: 9px 0 9px 0px;
+
+        :global {
+          .ant-input {
+            height: 40px;
+            border: none;
+            border-radius: 0;
+            // overflow-y: hidden;
+            resize: none;
+            background: transparent;
+            padding: 0;
+            line-height: 1.4;
+            &:focus {
+              box-shadow: none;
+            }
+          }
+        }
+      }
+    }
+
+    .input-typing__icon-send {
+      // transform: translateY(-50%);
+      // -ms-transform: translateY(-50%);
+      // -moz-transform: translateY(-50%);
+      // -webkit-transform: translateY(-50%);
+      // -o-transform: translateY(-50%);
+
+      .icon-send__wrap {
+        border-radius: 100%;
+        color: rgba(255, 255, 255, 1);
+        border: none;
+        outline: none;
+        // transition: background ease 0.08s;
+        // -moz-transition: background ease 0.08s;
+        // -o-transition: background ease 0.08s;
+        // -webkit-transition: background ease 0.08s;
+      }
+
+      &.input-typing__icon-send--disabled {
+        .icon-send__wrap {
+          background: rgb(103, 103, 103, 0.4);
+          cursor: not-allowed;
+          pointer-events: none;
+        }
+      }
+
+      &.input-typing__icon-send--active {
+        .icon-send__wrap {
+          cursor: pointer;
+          background: linear-gradient(90deg, #019695 0%, #047ebe 100%);
+          // background: v.$primaryColor;
+          // background: v.$primaryColor;
+          // background: v.$primaryColor;
+          // background: v.$primaryColor;
+        }
+      }
+    }
+  }
+
+  @media (min-width: 1024px) {
+  }
+}

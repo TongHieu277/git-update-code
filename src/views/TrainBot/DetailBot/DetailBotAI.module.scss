@@ -1,0 +1,64 @@
+@use '@/styles/variable' as v;
+
+.detial-bot-AI__wrap {
+  .detial-bot-AI__container {
+    .detial-bot-AI__tabs {
+      :global {
+        .ant-tabs-nav {
+          .ant-tabs-nav-wrap {
+            .ant-tabs-nav-list {
+              .ant-tabs-tab {
+                .ant-tabs-tab-btn {
+                  font-weight: 500;
+
+                  @media (min-width: 1024px) {
+                    font-size: 16px;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .ant-tabs-content-holder {
+          flex: 1;
+          overflow: hidden;
+
+          .ant-tabs-content {
+            overflow-y: auto;
+            height: 100%;
+
+            .ant-tabs-tabpane {
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// .titlePageBot {
+//   font-size: 24px;
+//   font-weight: 700;
+//   line-height: 2.25rem;
+// }
+
+// .trainbot__tabbar_text {
+//   white-space: nowrap;
+//   margin: 0 10px;
+//   font-size: 16px;
+//   font-weight: 600;
+//   cursor: pointer;
+//   transition: all 0.25s ease-in 0s;
+//   -moz-transition: all 0.25s ease-in 0s;
+//   -webkit-transition: all 0.25s ease-in 0s;
+//   -o-transition: all 0.25s ease-in 0s;
+// }
+
+// .trainbot__tabbar_text_selected {
+//   @extend .trainbot__tabbar_text;
+//   color: v.$primaryColor;
+//   border-bottom: 1.2px solid v.$primaryColor;
+//   padding: 0px 6px;
+// }

@@ -1,0 +1,77 @@
+// @use '@/styles/variable' as v;
+
+// .app-login__wrapper {
+//   .app-login__left {
+//     .app-login__logo-wrap {
+//       .app-login__logo {
+//         object-fit: contain;
+//         -o-object-fit: contain;
+//       }
+//     }
+
+//     // .app-login__login-wrapper {
+//     //   .login-wrapper__wrap {
+//     //     .form__item {
+//     //       .form__input,
+//     //       .form__button {
+//     //         height: 36px;
+//     //       }
+//     //     }
+//     //   }
+//     // }
+
+//     .multiple-language__wrap {
+//       .multiple-language__item {
+//         width: fit-content;
+//         cursor: pointer;
+//       }
+//     }
+
+//     .login-with-google__wrap {
+//       .login-with-google__box {
+//         height: 36px;
+//         border: 1px solid #ececec;
+//         border-radius: 6px;
+//         box-shadow: 0 1px 2px 0 rgba(21, 29, 40, 0.04), inset 0 2px 0 1px hsla(0, 0%, 100%);
+//       }
+//     }
+//   }
+
+//   .app-login__right {
+//     background: url('/images/bg-register.png') no-repeat;
+//     background-size: cover;
+//     background-position: center;
+
+//     .suggest-register__btn {
+//       button {
+//         height: 36px;
+//       }
+//     }
+//   }
+
+//   .text-forgot-password {
+//     &:hover {
+//       color: v.$primaryColor;
+//     }
+//   }
+
+//   @media (min-width: 1024px) {
+//     .app-login__left {
+//       .app-login__login-wrapper {
+//         .login-wrapper__wrap {
+//           max-width: 400px;
+//         }
+//       }
+//     }
+
+//     .app-login__right {
+//       width: 46%;
+//     }
+//   }
+
+//   @media (min-width: 1560px) {
+//     .app-login__right {
+//       width: 40%;
+//     }
+//   }
+// }

@@ -1,0 +1,40 @@
+.model-chat-footer {
+  font-size: 12px;
+  flex-direction: row;
+  align-items: center;
+  height: 32px;
+  min-height: 32px;
+  border-top: 1px solid rgba(79, 89, 102, 0.078);
+  // background: #f9fafb;
+  border-radius: 0 0 12px 12px;
+  gap: 8px;
+  padding: 0 12px;
+
+  .hover-text {
+    .fa-up {
+      display: none;
+    }
+
+    &:hover {
+      .fa-up {
+        display: block;
+      }
+
+      .fa-down {
+        display: none;
+      }
+    }
+  }
+
+  .deep-research {
+    background: linear-gradient(90deg, #019695 0%, #047ebe 100%);
+    border-radius: 16px;
+    padding: 2px 12px;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  @media (min-width: 1024px) {
+  }
+}

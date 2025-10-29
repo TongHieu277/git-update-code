@@ -1,0 +1,15 @@
+@use '@/styles/variable' as v;
+
+.app-footer {
+  background: linear-gradient(90deg, v.$primaryColor 0.45%, #0576cb 99.99%);
+  background: -webkit-linear-gradient(0deg, v.$primaryColor 0.45%, #0576cb 99.99%);
+  background: -moz-linear-gradient(90deg, v.$primaryColor 0.45%, #0576cb 99.99%);
+  background: -o-linear-gradient(90deg, v.$primaryColor 0.45%, #0576cb 99.99%);
+
+  .app-footer__link-social-wrap {
+    a {
+      color: rgba(255, 255, 255, 1);
+      font-weight: 500;
+    }
+  }
+}

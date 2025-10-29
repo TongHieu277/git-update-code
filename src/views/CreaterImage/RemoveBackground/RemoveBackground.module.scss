@@ -1,0 +1,93 @@
+@use '@/styles/variable' as v;
+@use '@/styles/mixin' as m;
+
+.box-chat-body-wrapper {
+  flex: 1;
+  flex-direction: column;
+  -ms-flex-direction: column;
+  justify-content: space-between;
+  overflow-y: hidden;
+  height: 100%;
+
+  .box-message-wrapper {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    @include m.styleSrollBar();
+
+    .box-message {
+      overflow-y: auto;
+      width: 100%;
+      max-width: 100%;
+      margin: auto;
+    }
+  }
+
+  .box-chat-typing-wrapper {
+    padding: 8px;
+    width: 100%;
+    max-width: 100%;
+
+    > div {
+      padding: 8px;
+      border-radius: 12px;
+      border: 1px solid rgb(208, 213, 221, 1);
+      box-shadow: 0 0 #0000, 0 0 #0000, 0 4px 8px -2px rgba(16, 24, 40, 0.1), 0 2px 4px -2px rgba(16, 24, 40, 0.06);
+    }
+
+    .button-send-message {
+      button {
+        border-radius: 999px;
+        width: 130px;
+        padding: 10px;
+        height: 40px;
+
+        span {
+          font-size: 16px;
+        }
+
+        &:disabled {
+          background: rgba(0, 183, 18, 0.4);
+          color: #fff;
+        }
+      }
+    }
+
+    .close-icon {
+      background: #000;
+      border-radius: 999px;
+      height: 24px;
+      width: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: absolute;
+      right: -11px;
+      top: -5px;
+      z-index: 99;
+
+      &:hover {
+        background: v.$primaryColor;
+      }
+
+      img {
+        filter: brightness(0) invert(1);
+      }
+    }
+  }
+
+  @media (min-width: 992px) {
+    .box-message-wrapper {
+      .box-message {
+        max-width: 830px;
+        width: 830px;
+      }
+    }
+
+    .box-chat-typing-wrapper {
+      margin: 0 auto 10px;
+      width: 830px;
+      max-width: 830px;
+    }
+  }
+}

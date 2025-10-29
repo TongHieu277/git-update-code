@@ -1,0 +1,15 @@
+.cts__wrap {
+  .cts__container {
+    .cts__form {
+      :global {
+        .ant-form-item {
+          .ant-row.ant-form-item-row {
+            .ant-col.ant-form-item-label {
+              font-weight: 500;
+            }
+          }
+        }
+      }
+    }
+  }
+}

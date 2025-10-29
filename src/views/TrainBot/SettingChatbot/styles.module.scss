@@ -1,0 +1,63 @@
+@use '@/styles/variable' as v;
+
+.content_border {
+  border-top: 1px solid #dee2e6;
+}
+
+.modal_save {
+  position: absolute;
+  width: 90%;
+
+  .event_button {
+    border-top: 1px solid rgb(229, 231, 235, 1);
+    @media screen and (max-width: 768px) {
+      & {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+      }
+    }
+  }
+  .button_cancel {
+    border-radius: 8px;
+    color: #10a37f;
+    border: 1px solid #bbb9b9;
+    cursor: pointer;
+  }
+
+  .button_save {
+    background: v.$backgroundColorLinear;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+.border_selected {
+  border-color: #10a37f !important;
+}
+
+.color_picker {
+  position: relative;
+  overflow: hidden;
+  width: 50px;
+  height: 50px;
+  border: 2px solid #ddd;
+  border-radius: 0.75rem;
+
+  input {
+    position: absolute;
+    right: -8px;
+    top: -10px;
+    width: 68px;
+    height: 68px;
+    border: none;
+  }
+}
+
+.automatic_reply {
+  :global {
+    .ant-switch {
+      background-color: #dee2e6;
+    }
+  }
+}

@@ -1,0 +1,49 @@
+@use '@/styles/variable' as v;
+
+.detail-bot-AI__wrap {
+  .detail-bot-AI__container {
+    :global {
+      .ant-segmented {
+        .ant-segmented-group {
+          .ant-segmented-item-selected,
+          .ant-segmented-item:active {
+            background: linear-gradient(to right, #029597, #067ac6) !important;
+          }
+        }
+      }
+    }
+    .detail-bot-AI__tabs {
+      :global {
+        .ant-tabs-nav {
+          .ant-tabs-nav-wrap {
+            .ant-tabs-nav-list {
+              .ant-tabs-tab {
+                .ant-tabs-tab-btn {
+                  font-weight: 500;
+
+                  @media (min-width: 1024px) {
+                    font-size: 16px;
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .ant-tabs-content-holder {
+          flex: 1;
+          overflow: hidden;
+
+          .ant-tabs-content {
+            overflow-y: auto;
+            height: 100%;
+
+            .ant-tabs-tabpane {
+              height: 100%;
+            }
+          }
+        }
+      }
+    }
+  }
+}

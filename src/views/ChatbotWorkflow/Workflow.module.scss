@@ -1,0 +1,29 @@
+.main-workflow {
+  @media (min-width: 1024px) {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .tab-workflow {
+      overflow: hidden;
+      :global {
+        .ant-tabs {
+          height: 100%;
+
+          .ant-tabs-content-holder {
+            flex: 1;
+            overflow: hidden;
+
+            .ant-tabs-content {
+              height: 100%;
+
+              .ant-tabs-tabpane {
+                height: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

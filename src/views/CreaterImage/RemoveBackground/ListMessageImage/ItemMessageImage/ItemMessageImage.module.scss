@@ -1,0 +1,68 @@
+@use '@/styles/mixin' as m;
+
+.message-item {
+  flex: 1;
+}
+
+.message-item--user-message {
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.message-item-content-message {
+  font-size: 0.95rem;
+  max-width: 75%;
+
+  // word-wrap: break-word;
+
+  .message-item-content--bot {
+    background-color: rgba(var(--CakeAI-app-chat-bot-primary-color));
+    border-radius: 5px 10px 10px 10px;
+
+    a {
+      text-decoration: underline;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .message-item-content--pending {
+    display: inline-block;
+
+    @for $i from 1 through 3 {
+      > span:nth-child(#{$i}) {
+        display: inline-block;
+        @include m.mixinLoadingDots(calc($i / 10 * 1.25));
+      }
+    }
+  }
+}
+
+.button-get-voice-wrapper {
+  margin-left: calc(42px + 8px);
+
+  :global {
+    .ant-btn {
+      height: 24px;
+      padding-right: 0;
+      padding-left: 0;
+    }
+
+    .ant-btn-text:not(:disabled):not(.ant-btn-disabled) {
+      background: transparent;
+    }
+
+    .ant-btn {
+      > span {
+        width: 100%;
+        height: 100%;
+
+        > svg {
+          color: rgba(var(--CakeAI-app-chat-bot-primary-color));
+        }
+      }
+    }
+  }
+}

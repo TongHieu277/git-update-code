@@ -1,0 +1,306 @@
+@use '@/styles/variable' as v;
+
+.item-prompt__wrap {
+  width: 30%;
+
+  .item-prompt__container {
+    border: 1px solid rgba(82, 100, 154, 0.13);
+    transition: all ease-in-out 0.15s;
+    -webkit-transition: all ease-in-out 0.15s;
+    -moz-transition: all ease-in-out 0.15s;
+    -o-transition: all ease-in-out 0.15s;
+
+    &:hover {
+      box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.08), 0 8px 24px 0 rgba(0, 0, 0, 0.04);
+    }
+  }
+
+  .item-prompt__top {
+    .ip-infor__wrap {
+      .ip-infor__name {
+        color: #1c1d23;
+      }
+
+      .ip-infor__des {
+        color: rgba(56, 55, 67, 0.8);
+      }
+    }
+  }
+
+  .ip__divider {
+    border-bottom: 0.5px solid #f0f0f5;
+  }
+
+  .item-prompt__end {
+    .item-prompt__evaluate {
+      > div {
+        > div {
+          color: rgba(29, 28, 35, 0.35);
+        }
+      }
+    }
+  }
+}
+
+.chat-with-assistant__wrap {
+  .chat-with-assistant__container {
+    .chat-with-assistant__chat-body {
+      padding-top: 35px;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .chat-body__wrap {
+      .chat-body__container {
+        .chat-body__title-may-i-help-you {
+          // font-size: 20px;
+          // line-height: 28px;
+          .title-welcome {
+            font-size: 16px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #01998f 0%, #047bc2 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+          }
+          flex: 1;
+          overflow: hidden auto;
+
+          &--hidden {
+            display: none;
+          }
+        }
+
+        .chat-body__history-conversation {
+          // width: 100%;
+          color: inherit;
+
+          &--hidden {
+            display: none;
+          }
+        }
+      }
+
+      // .chat-body__form {
+      //   .chat-body-form__wrap {
+      //   }
+      // }
+
+      .chat-body__config {
+        .config__list {
+          // :global {
+          //   .ant-form-item {
+          //     min-width: 124px;
+          //     margin-bottom: 12px;
+          //   }
+          // }
+        }
+      }
+
+      .chat-body__input-group {
+        .input-group__wrap {
+          .input-group__input-box {
+            border: 1px solid #d9d9d9;
+            background: #ffffff;
+            border-radius: 12px;
+
+            .input-group__attach-file {
+              // transform: translateY(-50%);
+              // -ms-transform: translateY(-50%);
+              // -moz-transform: translateY(-50%);
+              // -webkit-transform: translateY(-50%);
+              // -o-transform: translateY(-50%);
+              // z-index: 9;
+            }
+
+            .input-typing__wrap {
+              display: flex;
+              // align-items: center;
+              flex-direction: column;
+              padding: 0 10px;
+
+              .input-typing__input {
+                width: 100%;
+                margin-bottom: 0;
+                padding: 9px 0;
+
+                :global {
+                  .ant-input {
+                    height: 40px;
+                    border: none;
+                    border-radius: 0;
+                    // overflow-y: hidden;
+                    resize: none;
+                    background: transparent;
+                    padding: 0;
+                    line-height: 1.4;
+
+                    &:focus {
+                      box-shadow: none;
+                    }
+                  }
+                }
+              }
+            }
+
+            .input-typing__icon-send {
+              // transform: translateY(-50%);
+              // -ms-transform: translateY(-50%);
+              // -moz-transform: translateY(-50%);
+              // -webkit-transform: translateY(-50%);
+              // -o-transform: translateY(-50%);
+
+              .icon-send__wrap {
+                border-radius: 100%;
+                color: rgba(255, 255, 255, 1);
+                border: none;
+                outline: none;
+                // transition: background ease 0.08s;
+                // -moz-transition: background ease 0.08s;
+                // -o-transition: background ease 0.08s;
+                // -webkit-transition: background ease 0.08s;
+              }
+
+              &.input-typing__icon-send--disabled {
+                .icon-send__wrap {
+                  background: rgb(103, 103, 103, 0.4);
+                  cursor: not-allowed;
+                  pointer-events: none;
+                }
+              }
+
+              &.input-typing__icon-send--active {
+                .icon-send__wrap {
+                  cursor: pointer;
+                  background: linear-gradient(90deg, #019695 0%, #047ebe 100%);
+                  // background: v.$primaryColor;
+                  // background: v.$primaryColor;
+                  // background: v.$primaryColor;
+                  // background: v.$primaryColor;
+                }
+              }
+            }
+          }
+        }
+      }
+
+      .chat-body__suggestion-prompt {
+        .suggestion-prompt__wrap {
+          .suggestion-prompt__item {
+            color: rgba(103 103 103 / 1);
+            border: 1px solid #0000001a;
+            font-size: 12px;
+          }
+        }
+
+        &--hidden {
+          display: none;
+        }
+      }
+    }
+  }
+
+  @media (min-width: 768px) {
+    .chat-with-assistant__container {
+      .chat-body__wrap {
+        .chat-body__container {
+          .chat-body__title-may-i-help-you {
+            // font-size: 24px;
+            // line-height: 32px;
+          }
+        }
+
+        .chat-body__suggestion-prompt {
+          .suggestion-prompt__wrap {
+            .suggestion-prompt__item {
+              font-size: 13px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .chat-with-assistant__container {
+      .chat-with-assistant__chat-body {
+        padding-top: 12px;
+      }
+
+      .chat-body__wrap {
+        .chat-body__container {
+          .chat-body__title-may-i-help-you {
+            .title-welcome {
+              max-width: 800px;
+              margin: 0 auto;
+              font-size: 28px;
+            }
+          }
+        }
+
+        // .chat-body__form {
+        //   .chat-body-form__wrap {
+        //   }
+        // }
+      }
+    }
+  }
+}
+
+// :global(.ant-form-item) {
+//   min-width: 124px;
+//   margin-bottom: 12px;
+// }
+
+// :global(.ant-input) {
+//   height: 40px;
+//   border: none;
+//   overflow-y: hidden;
+//   resize: none;
+//   padding: 13px 0 0;
+//   line-height: 1;
+//   &:focus {
+//     box-shadow: none;
+//   }
+// }
+
+.audio-wave {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 15px;
+}
+
+.audio-wave {
+  span {
+    width: 3px;
+    background: #4f46e5;
+    animation: wave 1s infinite ease-in-out;
+  }
+}
+
+.audio-wave span:nth-child(1) {
+  animation-delay: 0s;
+}
+.audio-wave span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.audio-wave span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+.audio-wave span:nth-child(4) {
+  animation-delay: 0.6s;
+}
+.audio-wave span:nth-child(5) {
+  animation-delay: 0.8s;
+}
+
+@keyframes wave {
+  0%,
+  100% {
+    height: 10%;
+  }
+  50% {
+    height: 100%;
+  }
+}

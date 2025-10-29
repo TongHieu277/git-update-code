@@ -1,0 +1,131 @@
+.main-workspace {
+  width: 100%;
+  overflow: auto;
+
+  @media (min-width: 1024px) {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+  // Mobile styles (default)
+  .section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .section-search {
+    background: #f9fafb;
+    border-radius: 20px;
+    padding: 8px;
+    width: 100%;
+
+    > div {
+      &::-webkit-scrollbar {
+        height: 2px;
+      }
+    }
+
+    form {
+      :global {
+        .ant-form-item {
+          margin-bottom: 0;
+
+          .ant-input-affix-wrapper {
+            border: none;
+            border-radius: 20px;
+            height: 36px;
+            font-size: 14px;
+
+            &:focus-within {
+              box-shadow: none;
+            }
+          }
+        }
+      }
+    }
+
+    .item-selected {
+      background: linear-gradient(90deg, #019b8e 0%, #0579c6 100%);
+      color: #ffffff;
+    }
+
+    .item-hover:hover {
+      background: linear-gradient(90deg, #019b8e 0%, #0579c6 100%);
+      color: #ffffff;
+      cursor: pointer;
+    }
+  }
+
+  // Tablet styles
+  @media (min-width: 768px) {
+    .section-title {
+      margin-bottom: 7px;
+      padding: 0 14px;
+      font-size: 15px;
+    }
+
+    .section-search {
+      border-radius: 30px;
+      padding: 9px;
+
+      > div {
+        &::-webkit-scrollbar {
+          height: 2.5px;
+        }
+      }
+
+      form {
+        :global {
+          .ant-form-item {
+            .ant-input-affix-wrapper {
+              border-radius: 30px;
+              height: 38px;
+              font-size: 15px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Desktop styles
+  @media (min-width: 1024px) {
+    flex: 1;
+
+    .section-title {
+      margin-bottom: 8px;
+      padding: 0 16px;
+      font-size: 16px;
+    }
+
+    .section-search {
+      border-radius: 40px;
+      padding: 10px;
+      max-width: 100px;
+
+      > div {
+        &::-webkit-scrollbar {
+          height: 3px;
+        }
+      }
+
+      form {
+        :global {
+          .ant-form-item {
+            .ant-input-affix-wrapper {
+              border-radius: 46px;
+              height: 40px;
+              font-size: 16px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+}

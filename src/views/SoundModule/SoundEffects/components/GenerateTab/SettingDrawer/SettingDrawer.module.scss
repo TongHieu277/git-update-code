@@ -1,0 +1,73 @@
+.sd__wrap {
+  .sd__header {
+    :global {
+      .ant-drawer-header-title {
+        flex-direction: row-reverse;
+        -ms-flex-direction: row-reverse;
+
+        .ant-drawer-title {
+          display: flex;
+          align-items: center;
+          column-gap: 6px;
+        }
+      }
+    }
+
+    .sdh__icon {
+      border: 1px solid rgba(0, 0, 29, 0.102);
+      color: hsl(240 4.7% 66.7%);
+    }
+  }
+
+  .sd__body {
+    .sd__form {
+      .sd-form__wrap {
+        > .sd-form__group {
+          .form-group__body {
+            .fgb__des {
+              color: rgba(0, 0, 17, 0.529);
+            }
+          }
+
+          &:first-child {
+            .form-group__body {
+              .fgb__form-item {
+                margin-bottom: 8px;
+
+                :global {
+                  .ant-row.ant-form-item-row {
+                    flex-direction: row-reverse;
+                    -ms-flex-direction: row-reverse;
+                    column-gap: 6px;
+
+                    .ant-form-item-control {
+                      flex: initial;
+                      width: fit-content;
+                    }
+
+                    .ant-form-item-label {
+                      flex: 1;
+
+                      label {
+                        color: rgba(0, 0, 17, 0.529);
+
+                        &::after {
+                          display: none;
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+
+        .sd-form__divider {
+          height: 1px;
+          background-color: hsl(220 13% 91%);
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,142 @@
+.et__wrap {
+  .et__container {
+    .et__categories {
+      .category-layer__left,
+      .category-layer__right {
+      }
+
+      .categories {
+        .item-category__wrap {
+          height: 120px;
+          width: 120px;
+
+          .item-category__link {
+            .item-category__img {
+            }
+
+            .item-category__layer {
+            }
+
+            .item-category__name {
+            }
+          }
+        }
+      }
+    }
+
+    .se__form-search {
+      .form-search__container {
+        .form-search__title {
+        }
+
+        .fsform__wap {
+          .fsform__form {
+            .fsform__form-item {
+              :global {
+                .ant-row.ant-form-item-row {
+                  .ant-col.ant-form-item-control {
+                    .ant-form-item-control-input {
+                      min-height: 36px;
+                    }
+                  }
+                }
+              }
+
+              .fsform__input {
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .se-prompt__group {
+      .se-prompt__des {
+        color: rgba(0, 0, 17, 0.529);
+      }
+
+      .se__list-prompt {
+        > .se__item-prompt {
+          transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+          -webkit-transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+          -moz-transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+          -o-transition: all cubic-bezier(0.4, 0, 0.2, 1) 0.15s;
+
+          .item-prompt__info {
+            .item-prompt__image {
+              width: 42px;
+              height: 42px;
+              border-radius: 100%;
+            }
+
+            .item-info__text {
+              .item-info__name-group {
+                .name-group__name {
+                  font-weight: 400;
+                }
+
+                .name-group__icon-copy {
+                  border: 1px solid rgba(0, 0, 29, 0.102);
+
+                  svg {
+                    font-size: 0.625rem;
+                  }
+                }
+              }
+
+              .item-infor__des {
+                color: rgba(0, 0, 17, 0.529);
+              }
+            }
+          }
+
+          &:hover {
+            background-color: rgba(0, 0, 0, 0.02);
+
+            .item-prompt__info {
+              .item-info__text {
+                .item-info__name-group {
+                  .name-group__icon-copy {
+                    display: flex;
+                  }
+                }
+              }
+            }
+          }
+
+          &:not(:last-child) {
+            border-bottom: 1px solid rgba(0, 0, 29, 0.102);
+          }
+        }
+      }
+    }
+  }
+
+  @media (min-width: 768px) {
+    .et__container {
+      .et__categories {
+        .category-layer__left,
+        .category-layer__right {
+        }
+
+        .categories {
+          .item-category__wrap {
+            height: 150px;
+            width: 150px;
+
+            .item-category__link {
+              .item-category__img {
+              }
+
+              .item-category__layer {
+              }
+
+              .item-category__name {
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

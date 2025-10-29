@@ -1,0 +1,63 @@
+@use '@/styles/variable' as v;
+
+.textArea {
+  border: none;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  height: 40px !important;
+  padding-top: 8px !important ;
+  &:hover,
+  &:focus {
+    border: none;
+  }
+}
+
+.input-group__input-box {
+  border: 1px solid #d9d9d9;
+  background: #ffffff;
+  border-radius: 30px;
+
+  .input-typing__wrap {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 10px;
+    .input-typing__input {
+      width: 100%;
+      margin-bottom: 0;
+      margin-left: 10px;
+
+      :global {
+        .ant-input {
+          height: 40px;
+          border: none;
+          overflow-y: hidden;
+          resize: none;
+          padding: 13px 0 0;
+          line-height: 1;
+          &:focus {
+            box-shadow: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+.button-send-message {
+  width: 28px;
+  height: 28px;
+  aspect-ratio: 1 / 1;
+  background-color: v.$primaryColor;
+  border-radius: 50%;
+  color: rgba(var(--CakeAI-app-chat-bot-primary-color));
+  line-height: 54px;
+
+  &.button-send-message--disabled {
+    opacity: 0.2;
+    pointer-events: none;
+    cursor: default;
+  }
+}

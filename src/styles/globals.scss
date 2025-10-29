@@ -1,0 +1,112 @@
+@use './variable' as v;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+}
+
+html {
+  // overflow: hidden;
+}
+
+body {
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgb(51, 51, 51);
+  background-color: rgba(255, 255, 255, 1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  height: -webkit-fill-available;
+  scroll-behavior: smooth;
+
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -ms-flex-direction: column;
+  justify-content: space-between;
+}
+
+.text-primary {
+  color: v.$primaryColor;
+}
+
+.bg-primary {
+  background-color: v.$primaryColor;
+}
+
+.container {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 36em) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 48em) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 62em) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 75em) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 87.5em) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+.container:where(.fluid) {
+  max-width: 100%;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.app-main-element {
+  flex: 1;
+  overflow: hidden;
+
+  > * {
+    height: 100%;
+  }
+
+  @media (min-width: 1024px) {
+    display: flex;
+
+    > div {
+      &:last-child {
+        flex-grow: 1;
+      }
+    }
+  }
+}
+
+.ant-btn:disabled {
+  color: #d9d9d9 !important;
+  background: rgba(0, 0, 0, 0.4) !important;
+}

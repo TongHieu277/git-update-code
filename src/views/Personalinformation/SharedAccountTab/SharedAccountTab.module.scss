@@ -1,0 +1,90 @@
+@use '@/styles/variable' as v;
+
+.shared-account-tab__wrap {
+  .shared-account-tab__container {
+    .shared-account__list {
+      .shared-account__item {
+        .item__wrap {
+          .item__header {
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgb(240, 240, 240);
+
+            .item__image {
+              width: 36px;
+              height: 36px;
+              border-radius: 100%;
+              color: rgba(255, 255, 255, 1);
+              background: linear-gradient(45deg, v.$primaryColor 0%, rgba($color: v.$primaryColor, $alpha: 0.65) 100%);
+              background: -moz-linear-gradient(
+                45deg,
+                v.$primaryColor 0%,
+                rgba($color: v.$primaryColor, $alpha: 0.65) 100%
+              );
+              background: -webkit-linear-gradient(
+                -135deg,
+                v.$primaryColor 0%,
+                rgba($color: v.$primaryColor, $alpha: 0.65) 100%
+              );
+              background: -o-linear-gradient(
+                45deg,
+                v.$primaryColor 0%,
+                rgba($color: v.$primaryColor, $alpha: 0.65) 100%
+              );
+            }
+
+            .item__icon-action {
+              border: 1px solid rgb(240, 240, 240);
+            }
+          }
+        }
+
+        .item__body {
+          > .item__info {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            column-gap: 4px;
+            width: 100%;
+            overflow: hidden;
+            margin-top: 4px;
+
+            .info__icon {
+              width: 14%;
+
+              svg {
+                font-size: 14.5px;
+                color: #5a5a5a;
+              }
+            }
+
+            .info__text {
+              flex: 1;
+              width: calc(100% - 26px);
+              overflow: hidden;
+              white-space: nowrap;
+              text-wrap: nowrap;
+              text-overflow: ellipsis;
+            }
+
+            &:first-child {
+              .item__number {
+                font-weight: 600;
+                width: 14%;
+              }
+
+              .info__text {
+                font-weight: 500;
+              }
+            }
+          }
+        }
+
+        :global {
+          .ant-card-body {
+            padding: 12px;
+          }
+        }
+      }
+    }
+  }
+}

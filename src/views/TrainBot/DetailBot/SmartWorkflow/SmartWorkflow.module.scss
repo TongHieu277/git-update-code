@@ -1,0 +1,78 @@
+@use '@/styles/variable' as v;
+
+.sw__wrap {
+  .sw__container {
+    .sw-header__wrap {
+      .sw-header__container {
+        .sw-header__infor-bot {
+          max-width: 320px;
+
+          .infor-bot__avatar {
+            background-color: rgba(87, 104, 161, 0.08);
+          }
+
+          .infor-bot__info {
+            .infor-bot__name,
+            .infor-bot__description {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+
+    .sw-body__wrap {
+      .sw-workflow__list {
+        .sw-workflow__item {
+          box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.08), 0 8px 24px 0 rgba(0, 0, 0, 0.04);
+          border: 1px solid rgba(82, 100, 154, 0.13);
+          transition: background linear 0.15s;
+          -webkit-transition: background linear 0.15s;
+          -moz-transition: background linear 0.15s;
+          -o-transition: background linear 0.15s;
+
+          &:hover {
+            background-color: rgba(0, 0, 0, 0.025);
+          }
+
+          .item__link {
+            // .item__logo {
+            // }
+
+            .item__infor {
+              .infor__top {
+                .infor__name {
+                  color: #333;
+                }
+
+                // .infor__status {
+                //   .infor-status__icon {
+                //   }
+
+                //   .infor-status__text {
+                //   }
+                // }
+
+                .item-dropdown-action__wrap {
+                  .item-dropdown-action__container {
+                    &:hover {
+                      background-color: rgba($color: #000000, $alpha: 0.1);
+
+                      > svg {
+                        color: v.$primaryColor;
+                      }
+                    }
+                  }
+                }
+              }
+
+              .infor__description {
+                color: rgba(32, 41, 69, 0.62);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+// @use '@/styles/variable' as v;
+
+.section-affiliate {
+  :global {
+    .ant-tabs-content-holder {
+      height: 100%;
+      overflow: hidden;
+
+      .ant-tabs-content,
+      .ant-tabs-tabpane {
+        height: 100%;
+        overflow: hidden auto;
+
+        &::-webkit-scrollbar {
+          width: 0px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+@use '@/styles/variable' as v;
+
+.trainbot__header {
+  .titleLinePageBot {
+    .titlePageBot {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 2.25rem;
+    }
+
+    .trainbot__tabbar_text {
+      white-space: nowrap;
+      margin: 0 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease-in 0s;
+      -moz-transition: all 0.25s ease-in 0s;
+      -webkit-transition: all 0.25s ease-in 0s;
+      -o-transition: all 0.25s ease-in 0s;
+    }
+
+    .trainbot__tabbar_text_selected {
+      @extend .trainbot__tabbar_text;
+      color: v.$primaryColor;
+      border-bottom: 1.2px solid v.$primaryColor;
+      padding: 0px 6px;
+    }
+  }
+}
+
+.trainbot__chatbot_list {
+  margin: 10px 20px;
+  display: grid;
+  gap: 20px 20px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-auto-columns: auto;
+
+  .trainbot__chatbot_item {
+    padding: 16px;
+    background-color: #fff;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 187.5px;
+
+    .item_bot_chat_icon {
+      margin-bottom: 6px;
+    }
+
+    .item_bot_chat_title {
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 700;
+      width: 100%;
+    }
+
+    .item_bot_chat_description {
+      font-size: 12px;
+      margin: 6px 0px;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .item_bot_chat_button {
+      > button {
+        border-radius: 10px;
+        font-weight: 600;
+      }
+
+      > button:first-child.light {
+        &:hover {
+          color: #fff;
+          background: v.$primaryColor;
+        }
+      }
+
+      > button:last-child.light {
+        color: #fff;
+        background: v.$primaryColor;
+
+        &:hover {
+          background: v.$primaryColor;
+        }
+      }
+    }
+  }
+  .trainbot__chatbot_item:hover {
+    border: 1px solid #019d8b;
+    background: #f5f5f5;
+  }
+  @media (max-width: 1420px) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  @media (max-width: 740px) {
+    grid-template-columns: 1fr 1fr;
+    margin: 10px 8px;
+  }
+
+  @media (max-width: 490px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.iconDelete:hover {
+  path {
+    stroke: red;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .titlePageBot {
+    white-space: nowrap;
+  }
+}

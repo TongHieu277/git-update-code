@@ -1,0 +1,46 @@
+@use '@/styles/variable' as v;
+
+.piv__wrap {
+  .piv-wrap__form {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    // background-color: rgba(0, 0, 0, 0.05);
+    // box-shadow: 0px 4px 12px rgba(64, 85, 128, 0.16);
+  }
+
+  .piv__form {
+    .piv__segmented {
+      background: #ececec;
+      padding: 3px;
+      :global {
+        .ant-segmented-group {
+          .ant-segmented-item {
+            .ant-segmented-item-label {
+              color: #adb1b3;
+              font-weight: 500;
+            }
+
+            &.ant-segmented-item-selected {
+              background: #fff !important;
+
+              // &::before {
+              //   content: '';
+              //   position: absolute;
+              //   inset: 0;
+              //   border-radius: inherit;
+              //   padding: 1px;
+              //   background: radial-gradient(66.82% 64.44% at 47.62% 98.05%, rgba(255, 255, 255, 0.48) 0%, #000000 100%);
+              //   -webkit-mask: linear-gradient(#fff, #fff) content-box, linear-gradient(#fff, #fff);
+              //   -webkit-mask-composite: xor;
+              //   mask-composite: exclude;
+              //   pointer-events: none;
+              // }
+              .ant-segmented-item-label {
+                color: #000;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

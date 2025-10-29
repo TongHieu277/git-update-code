@@ -1,0 +1,18 @@
+.list-media-script {
+  @media (min-width: 1024px) {
+    .item-media-script {
+      position: relative;
+      height: 200px;
+      cursor: pointer;
+      .item-content {
+        position: absolute;
+        bottom: 0;
+        padding: 10px;
+        background: #fff;
+        opacity: 0.8;
+        width: 100%;
+        border-radius: 0 0 0.375rem 0.375rem;
+      }
+    }
+  }
+}

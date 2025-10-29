@@ -1,0 +1,361 @@
+@use '@/styles/mixin' as m;
+@use '@/styles/variable' as v;
+
+.leftPageUpload {
+  height: 100%;
+  overflow-y: auto;
+
+  @media screen and (min-width: 1024px) {
+    &::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: rgba($color: #00000000, $alpha: 0.1);
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: rgba($color: #888, $alpha: 0.6);
+      border-radius: 4px;
+    }
+
+    &::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+    &::-webkit-scrollbar-thumb:horizontal:hover {
+      background: rgba($color: #888, $alpha: 0.68);
+    }
+    &::-webkit-scrollbar-thumb:vertical:hover {
+      background: rgba($color: #888, $alpha: 0.68);
+    }
+  }
+  @media screen and (max-width: 1024px) {
+    margin-bottom: 70px;
+  }
+}
+
+.titleUpload {
+  font-weight: 700;
+  font-size: 20px;
+}
+.desUpload {
+  font-size: 16px;
+  padding-bottom: 10px;
+}
+.boxUpload {
+  background-color: #f5f7f7;
+  border-radius: 1rem;
+  padding: 1rem;
+  // border: 1px solid #b6b7b7;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  // :global {
+  //   .ant-segmented-item-selected {
+  //     color: #10a37f;
+  //   }
+
+  //   .ant-segmented {
+  //     width: 100%;
+  //     @media screen and (max-width: 768px) {
+  //       & {
+  //         width: auto;
+  //       }
+  //     }
+  //   }
+
+  //   .ant-segmented-group {
+  //     justify-content: space-between;
+
+  //     .ant-segmented-item {
+  //       flex-basis: 25%;
+  //     }
+  //   }
+  //   .ant-upload-wrapper {
+  //     width: 100%;
+  //   }
+
+  //   // .ant-upload-drag-icon {
+  //   //   svg {
+  //   //     path {
+  //   //       stroke: #10a37f;
+  //   //     }
+  //   //   }
+  //   // }
+  // }
+}
+
+.boxUploadDark {
+  border-radius: 1rem;
+  border: 1px solid #b6b7b7;
+  .buttonSegmented {
+    margin: 0 10px;
+    color: #fff;
+  }
+  :global {
+    .ant-segmented-item-selected {
+      // .buttonSegmentedText {
+      background-color: #343541;
+      color: rgb(112 92 246);
+      // }
+    }
+    // .ant-segmented-item-selected {
+    // .buttonSegmentedText {
+    // color: rgb(112 92 246);
+    // }
+    // }
+    .ant-segmented {
+      background-color: #202123;
+      width: 100%;
+    }
+    .ant-segmented-group {
+      justify-content: space-between;
+
+      .ant-segmented-item {
+        flex-basis: 25%;
+      }
+    }
+    .ant-upload-wrapper {
+      width: 100%;
+    }
+    .ant-upload-text {
+      color: #fff !important;
+    }
+    .ant-upload-hint {
+      color: #fff !important;
+    }
+  }
+}
+
+.buttonUploadDark {
+  color: #fff !important;
+  background: v.$primaryColor;
+  font-weight: 600;
+  padding: 20px 10px;
+  span {
+    width: fit-content;
+  }
+  &:hover:not(:disabled) {
+    background-color: #fff;
+    color: #202123 !important;
+  }
+}
+.buttonUpload {
+  font-weight: 600;
+  color: #fff !important;
+  span {
+    width: fit-content;
+  }
+  &:hover:not(:disabled) {
+    background: v.$primaryColor !important;
+    color: #fff !important;
+  }
+  &:disabled {
+    color: rgba(0, 0, 0, 0.25) !important;
+    background: rgba(0, 0, 0, 0.04) !important;
+  }
+  &:hover:disabled {
+    border-color: #d9d9d9;
+  }
+}
+
+.buttonSegmented {
+  // width: 80px;
+  height: 80px;
+  padding: 0px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  .buttonSegmentedText {
+    white-space: pre-wrap;
+    font-weight: 600;
+    line-height: normal;
+  }
+  @media screen and (max-width: 768px) {
+    & {
+      height: 50px;
+    }
+  }
+}
+
+.iconDelete:hover {
+  path {
+    stroke: red;
+  }
+}
+.buttonFilterSelect {
+  background: #343541;
+  color: #fff;
+  font-weight: 500;
+  text-align: center;
+  border-radius: 6px;
+  margin: 0 10px;
+  padding: 8px 20px;
+}
+
+.buttonFilterSelectDark {
+  line-height: 45px;
+  width: 70px;
+  background: #fff;
+  font-weight: 500;
+  color: #343541;
+  text-align: center;
+  border-radius: 10px;
+  margin: 0 10px;
+}
+.buttonFilterDark {
+  line-height: 45px;
+  text-align: center;
+  margin: 0 10px;
+  color: #fff;
+  width: 70px;
+}
+.buttonFilter {
+  line-height: 45px;
+  text-align: center;
+  margin: 0 10px;
+  width: 70px;
+}
+.nameFileColumn {
+  overflow: hidden;
+  width: 300px;
+  text-decoration: dotted;
+}
+
+.tableDataFileDark {
+  :global {
+    .ant-table {
+      background: #202123;
+      color: #fff;
+    }
+    .ant-table-row:hover {
+      background: #202123;
+      color: #fff;
+    }
+    .ant-table-thead {
+      .ant-table-cell {
+        color: #fff;
+        background: #202123;
+      }
+    }
+    .ant-table-wrapper .ant-table {
+      border-radius: 8px;
+    }
+    .ant-table-wrapper .ant-table-tbody > tr > td {
+      border-bottom: none;
+    }
+    .ant-table-wrapper .ant-table-tbody > tr > td.ant-table-cell-row-hover {
+      background: #202123;
+    }
+    .ant-pagination-item-link {
+      color: #fff !important;
+    }
+  }
+}
+.boxInput {
+  background: #fff;
+  @media screen and (max-width: 768px) {
+    & {
+      padding: 10px !important;
+      border-radius: 10px;
+      input {
+        margin-right: 0 !important;
+      }
+    }
+  }
+}
+
+.button_get {
+  background: v.$primaryColor;
+  height: 100%;
+  border: unset;
+  padding: 8px 20px;
+  &:hover,
+  &:focus {
+    background: v.$primaryColor;
+  }
+  span {
+    color: #fff;
+  }
+}
+
+.modalList {
+  :global {
+    .ant-modal-content {
+      .ant-modal-close {
+        display: none;
+      }
+    }
+  }
+  .buttonSubmit {
+    background: #10a37f;
+    border: unset !important;
+    span {
+      color: #fff;
+    }
+  }
+}
+
+.listItemCheck {
+  display: flex;
+  flex-direction: column;
+  .item_check {
+    width: 100%;
+    label {
+      padding: 10px 0;
+      border-top: 1px solid #e5e7eb;
+      width: 100%;
+      :global {
+        .ant-checkbox::after {
+          border: unset;
+        }
+        .ant-checkbox-checked .ant-checkbox-inner {
+          background-color: #1677ff;
+          border-color: #1677ff;
+        }
+      }
+      > :nth-child(1) {
+        flex: 0 0 50px;
+      }
+      > :nth-child(2) {
+        padding: 0;
+        flex-grow: 1;
+        text-overflow: ellipsis;
+        overflow: hidden;
+      }
+    }
+  }
+}
+
+.title_all {
+  display: flex;
+  padding: 10px 0;
+  > :nth-child(1) {
+    flex: 0 0 50px;
+  }
+  > :nth-child(2) {
+    flex-grow: 1;
+  }
+}
+.textUploadFile {
+  white-space: nowrap;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media screen and (max-width: 1024px) {
+  .buttonSegmentedText {
+    white-space: nowrap !important;
+  }
+}
+
+.modal_edit {
+  :global {
+    .ant-modal-body {
+      height: 300px;
+      overflow-y: scroll;
+    }
+  }
+}

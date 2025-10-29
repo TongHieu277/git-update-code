@@ -1,0 +1,60 @@
+ {
+    "itemHintsTextToVideo": [
+        {
+            "title": "Lion",
+            "description":
+                "A lion with eagle wings patrols its territory, wings fully spread and soft shadows accentuate the texture of hair and feathers."
+        },
+        {
+            "title": "Parrot",
+            "description":
+                "Close-up, the early morning sun, a parrot with bright blue feathers and a yellow beak, standing on a red mailbox with a noisy street in the background"
+        },
+        {
+            "title": "Panda",
+            "description": "A panda plays guitar by the lake"
+        }
+    ],
+    "itemHintsImageToVideo":[
+        {
+            "name": "White Cat Worker",
+            "prompt": "An anthropomorphic white cat, dressed in tattered, red work attire and carrying cement on its shoulder, gets splashed with rain, leaving stains on its clothes. The background features a construction building with rain falling from the sky. The white cat turns away. the camera is stationary and a peaceful atmosphere in clear picture quality.",
+            "firstFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_zh_examples_白猫打工仔_firstFrame_1920.jpeg?x-kcdn-pid=112372",
+            "endFrameURL": null,
+            "coverPageURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_zh_examples_白猫打工仔_firstFrame_400.jpeg?x-kcdn-pid=112372",
+            "resourceURL": null
+        },
+        {
+            "name": "Real Woman",
+            "prompt": "A woman gets closer to a cat, and the cat gently sniffs her. A gentle breeze brushes her hair, the cat's fur, and the flowers in the background as clouds drift away.the camera zooms in",
+            "firstFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Real_Woman_1920.jpeg?x-kcdn-pid=112372",
+            "endFrameURL": null,
+            "coverPageURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Real_Woman_400.jpeg?x-kcdn-pid=112372",
+            "resourceURL": null
+        },
+        {
+            "name": "Fantasy Dragon",
+            "prompt": "A dragon approaches a person with its head. The wind blows the dragon, the person's clothes, and the water surface.the camera zooms in",
+            "firstFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Fantasy_Dragon_1920.jpeg?x-kcdn-pid=112372",
+            "endFrameURL": null,
+            "coverPageURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Fantasy_Dragon_400.jpeg?x-kcdn-pid=112372",
+            "resourceURL": null
+        },
+        {
+            "name": "House Surrounded by Cedars",
+            "prompt": "A house surrounded by snow pines, with snowflakes drifting in the sky and people walking in front of the house.the camera zooms in to reveal two fawns chatting inside the house, next to a roaring fireplace.",
+            "firstFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_zh_examples_雪松包围房子_firstFrame_1920.jpeg?x-kcdn-pid=112372",
+            "endFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_zh_examples_雪松包围房子_endFrame_1920.jpeg?x-kcdn-pid=112372",
+            "coverPageURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_zh_examples_雪松包围房子_firstFrame_400.jpeg?x-kcdn-pid=112372",
+            "resourceURL": null
+        },
+        {
+            "name": "Miniature Car",
+            "prompt": "Snowflakes fall as a car moves along the road.the camera follows the subject moving",
+            "firstFrameURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Miniature_Car_1920.jpeg?x-kcdn-pid=112372",
+            "endFrameURL": null,
+            "coverPageURL": "https://s21-kling.klingai.com/bs2/upload-ylab-stunt-sgp/kling/prompt-library-resources/image-to-video_1.6_en_examples_Miniature_Car_400.jpeg?x-kcdn-pid=112372",
+            "resourceURL": null
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+.dsv__drawer {
+  .dsv__body {
+    // .dsv__form {
+    //   .dsv-form__wrap {
+    //     .dsv-form__item {
+    //       .dsv-form__input {
+    //       }
+    //     }
+    //   }
+    // }
+
+    .voice__list {
+      .voice__item {
+        .item-voice__wrap {
+          transition: background linear 0.15s;
+          -webkit-transition: background linear 0.15s;
+          -moz-transition: background linear 0.15s;
+          -o-transition: background linear 0.15s;
+
+          .item-voice__left {
+            .item-voice__image {
+              border-radius: 100%;
+            }
+
+            .iv-image__icon-play {
+              border-radius: 100%;
+              transition: opacity ease-in 0.15s;
+              -webkit-transition: opacity ease-in 0.15s;
+              -moz-transition: opacity ease-in 0.15s;
+              -o-transition: opacity ease-in 0.15s;
+              z-index: 89;
+            }
+
+            .iv-image__icon-pause {
+              z-index: 99;
+            }
+          }
+
+          &:hover {
+            background-color: rgba(0, 0, 0, 0.04);
+
+            .iv-image__icon-play {
+              opacity: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+}
